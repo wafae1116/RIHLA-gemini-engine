@@ -1,0 +1,13 @@
+{
+    "name": "rihla-gemini-engine",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "chalk": "^5.6.2",
+        "dotenv": "^16.4.5",
+        "node-fetch": "^3.3.2"
+    }
+}
